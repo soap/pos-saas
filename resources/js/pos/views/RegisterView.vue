@@ -170,7 +170,7 @@ onMounted(load);
                 {{ session.shift ? 'ปิดกะ' : 'เปิดกะ' }}
             </button>
             <RouterLink v-if="canManage" :to="{ name: 'manage' }" class="rounded-lg px-3 py-2 text-sm font-medium hover:bg-teal-700">จัดการร้าน</RouterLink>
-"            <button
+            <button
                 v-if="isCustomerDisplaySupported"
                 type="button"
                 class="hidden rounded-lg px-3 py-2 text-sm font-medium hover:bg-teal-700 sm:block"
